@@ -3,4 +3,5 @@
 # Chapitres 
 
 ## Chapitre 1 - Fraction Partage
-> [[Cours|(https://github.com/homeostasie/2022-2023_artic/wiki/Chapitre-1---Fraction-partage)]].
+
+* [[Cours|(https://github.com/homeostasie/2022-2023_artic/wiki/Chapitre-1---Fraction-partage)]]
